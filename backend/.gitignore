@@ -1,0 +1,12 @@
+# Database
+portfolio.db
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment (if keeping venv in repo, remove this)
+# venv/
+
